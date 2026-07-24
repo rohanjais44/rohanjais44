@@ -79,7 +79,7 @@ Stress detection app with SHAP-faithful, explainable predictions.
 <td width="50%">
 
 **📚 LearnVault Pro**
-MERN-stack e-learning platform with Razorpay payments, role-based access, and subscription courses. Co-founded with Naveen Mishra and Shivansh Yadav.
+MERN-stack e-learning platform , role-based access, and subscription courses. Co-founded with [Naveen Mishra](https://github.com/) and [Shivansh Yadav](https://github.com/).
 `MongoDB` `Express` `React` `Node.js` `Razorpay`
 
 </td>
@@ -104,6 +104,6 @@ MERN-stack e-learning platform with Razorpay payments, role-based access, and su
 ### 📫 Connect
 
 <p>
-  <a href="https://www.linkedin.com/in/rohan-jaiswal00/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://rohan-jaiswal-portfolio.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-black?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/-Portfolio-black?style=flat-square&logo=vercel&logoColor=white" /></a>
 </p>
